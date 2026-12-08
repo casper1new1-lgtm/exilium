@@ -1,0 +1,74 @@
+{
+  "allowed_codes": [
+    "SLCOT-RSMH6-QZ2EW-RRQ4V",
+    "4MJQA-CKQ4M-SDWZS-S6EXY",
+    "TR3V5-W6LYW-G5DOA-WGH23",
+    "SX5N6-7TU53-A3O4K-2F7EK",
+    "JDVU4-FTLFB-75SX2-VQ77D",
+    "PONTC-6VIMF-IWS3K-UUXTC",
+    "STMYX-JCQCZ-Z4J6A-ITYB5",
+    "6HIY3-KH3UU-4S5GF-M7DM4",
+    "COW4C-JJGKV-67FF3-3DCY6",
+    "ADOOT-WUKGI-4HIGE-RBSVN",
+    "5Z2GC-4B63Q-V6R2M-BHZFV",
+    "XDES3-JX7PO-QK7LO-EPNRL",
+    "P4AUL-INBCH-UMBG6-C3FYG",
+    "FOFGD-ES7KU-XIVMC-5RX5K",
+    "QH4UZ-NGTGD-FW72H-T3TUW",
+    "WLZXB-ZSQ3L-CVEW3-3S5YG",
+    "GGGV5-FTWAH-GQDZ6-PUETR",
+    "FTCM3-OB7PV-UTZXO-MXKBX",
+    "PUS6Y-UBJX5-FKACY-FCBB2",
+    "EAMJK-TWA35-36SAP-TN6R6"
+  ],
+  "protected_files": [
+    "LineageEffect.u",
+    "LineageEffect2a.u",
+    "LineageEffect3a.u",
+    "LineageSkillEffect.u",
+    "Skillgrp.dat",
+    "user.ini"
+  ],
+  "files": [
+    {
+      "name": "system/LineageEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/harmony/raw/refs/heads/main/LineageEffect.u"
+    },
+    {
+      "name": "system/LineageEffect2a.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/LineageEffect2a.u"
+    },
+    {
+      "name": "system/LineageEffect3a.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/LineageEffect3a.u"
+    },
+    {
+      "name": "system/LineageEffect6a.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/LineageEffect6a.u"
+    },
+    {
+      "name": "system/LineageSkillEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/LineageSkillEffect.u"
+    },
+    {
+      "name": "system/1LineageSkillEffect.u",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/1LineageSkillEffect.u"
+    },
+    {
+      "name": "system/Skillgrp.dat",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/Skillgrp.dat"
+    },
+    {
+      "name": "system/L2GameDataName.dat",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/L2GameDataName.dat"
+    },
+    {
+      "name": "system/user.ini",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/user.ini"
+    },
+    {
+      "name": "system/Core.dll",
+      "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/Core.dll"
+    }
+  ]
+}
