@@ -36,6 +36,7 @@
     "skillgrp.dat",
     "user.ini",
     "LineageEffect3.u",
+    "SysTextures/LineageEffectsTextures2a.utx",
     "SysTextures/LineageEffectsTextures3.utx",
     "SysTextures/LineageEffectsTextures4.utx"
   ],
@@ -84,6 +85,10 @@
     {
       "name": "system/user.ini",
       "url": "https://github.com/casper1new1-lgtm/exilium/raw/refs/heads/main/user.ini"
+    },
+    {
+      "name": "SysTextures/LineageEffectsTextures2a.utx",
+      "url": "https://github.com/casper1new1-lgtm/H5new/raw/refs/heads/main/LineageEffectsTextures2a.utx"
     }
 
   ]
